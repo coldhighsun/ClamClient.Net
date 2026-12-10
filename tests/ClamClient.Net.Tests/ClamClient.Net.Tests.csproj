@@ -8,6 +8,8 @@
     <PackageReference Include="xunit.v3" />
     <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
+    <!-- Pin transitive System.Text.Json (via CodeCoverage) to a patched version: GHSA-jhxf-6qff-p2jg -->
+    <PackageReference Include="System.Text.Json" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\ClamClient.Net\ClamClient.Net.csproj" />
